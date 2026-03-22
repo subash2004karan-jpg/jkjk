@@ -1,0 +1,8 @@
+0000000000000000000000000000000000000000 25723ffbf808a569b03b86dc83140b9f84254d52 JK Mobiles Admin <admin@jkmobiles.com> 1774172904 +0530	commit (initial): Complete JK Mobiles system with certificate generation
+25723ffbf808a569b03b86dc83140b9f84254d52 0000000000000000000000000000000000000000 JK Mobiles Admin <admin@jkmobiles.com> 1774172922 +0530	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 25723ffbf808a569b03b86dc83140b9f84254d52 JK Mobiles Admin <admin@jkmobiles.com> 1774172922 +0530	Branch: renamed refs/heads/master to refs/heads/main
+25723ffbf808a569b03b86dc83140b9f84254d52 56095ac00566d7c667d5ba1afb428ead64263984 JK Mobiles Admin <admin@jkmobiles.com> 1774173067 +0530	commit: Add GitHub Pages deployment workflow
+0000000000000000000000000000000000000000 56095ac00566d7c667d5ba1afb428ead64263984 JK Mobiles Admin <admin@jkmobiles.com> 1774173325 +0530	checkout: moving from gh-pages to main
+0000000000000000000000000000000000000000 56095ac00566d7c667d5ba1afb428ead64263984 JK Mobiles Admin <admin@jkmobiles.com> 1774173381 +0530	checkout: moving from gh-pages-new to main
+56095ac00566d7c667d5ba1afb428ead64263984 56095ac00566d7c667d5ba1afb428ead64263984 JK Mobiles Admin <admin@jkmobiles.com> 1774173381 +0530	checkout: moving from main to gh-pages-deploy
+0000000000000000000000000000000000000000 bbab18bcb0dfe35e1712722e86b3b966a57b95ab JK Mobiles Admin <admin@jkmobiles.com> 1774173494 +0530	commit (initial): Deploy JK Mobiles website to GitHub Pages
